@@ -1,0 +1,88 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jiayi Li": {},
+    "Cong Fu": {},
+    "Jinbu Tang": {},
+    "Ligang Zhou": {},
+    "Hao Chen": {},
+    "Wei Zhou": {},
+    "Chen Chen": {},
+    "Jingchun Luo": {
+      "orcid": "0000-0001-5138-6458"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.28455737.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-026-06634-4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.28455737",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001196",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001196",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "MPD-DF: Multimodal Phenotyping Dataset of Driving Fatigue -- The Raw Dataset and Questionnaire Information",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "12.21 GB (101 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "MPD-DF is a multimodal phenotyping dataset of driving fatigue collected from 50 participants during a standardized 2-hour driving simulation. It includes 32-channel EEG, single-lead ECG, dual-channel EOG and thoracic respiratory effort signals, together with fatigue-related questionnaire results and expert-physician fatigue level annotations. The dataset supports fatigue-related algorithm development, cross-dataset model validation and investigation of fatigue mechanisms.",
+  "methods_description": "Fifty participants completed a standardized 2-hour driving simulation while 32-channel EEG, single-lead ECG, dual-channel EOG and thoracic respiratory effort were recorded at 500 Hz. Fatigue questionnaires were collected and an expert physician annotated fatigue levels. Recordings are stored as EDF files in BIDS format.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "driving fatigue"
+    },
+    {
+      "term": "multimodal physiological signals"
+    },
+    {
+      "term": "driving simulation"
+    },
+    {
+      "term": "ECG"
+    },
+    {
+      "term": "EOG"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "41d5d8697f05541c7c687f139dedb216ee133ede9c5fff238d930d79ca8bee9a"
+}
