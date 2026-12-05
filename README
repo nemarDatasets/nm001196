@@ -1,0 +1,41 @@
+# MPD-DF: Multimodal Phenotyping Dataset of Driving Fatigue -- The Raw Dataset and Questionnaire Information
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: MPD-DF: Multimodal Phenotyping Dataset of Driving Fatigue -- The Raw Dataset and Questionnaire Information. This deposit contains 50 participant(s); 100 EEG recording(s); task(s): mpddf. Source record: https://figshare.com/articles/dataset/MPD-DF_Multimodal_Phenotyping_Dataset_of_Driving_Fatigue_--_The_Raw_Dataset_and_Questionnaire_Information/28455737/1.
+Driving fatigue analysis using multimodal physiological signals has gained significant attention in human factor engineering. We established a publicly available Multimodal Phenotyping Dataset of Driving Fatigue (MPD-DF) from 50 participants using a standardized 2-hour driving simulation. This meticulously curated dataset incorporated multidimensional subjective and objective metrics for fatigue assessment, including multimodal physiological recordings (32-channel electroencephalogram, single-lead electrocardiogram, dual-channel electrooculogram, and thoracic respiratory effort signals). The supplementary metadata encompassed fatigue-associated questionnaire assessment results along with fatigue level annotations by an expert physician. The validity of the dataset was rigorously verified through multiple dimensions: (1) efficacy of fatigue induction, (2) statistical analysis of questionnaire results, (3) evaluation of signal quality, and (4) correlation between physiological signals and fatigue levels. This systematically validated dataset supports fatigue-related algorithm development, cross-dataset model validation, and investigation of fatigue mechanisms, thereby providing essen
+
+This BIDS dataset contains 100 recordings (100 EDF) from 50 subject labels, 208.1 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Jiayi Li, Cong Fu, Jinbu Tang, Ligang Zhou, Hao Chen, Wei Zhou, Chen Chen, Jingchun Luo. "MPD-DF: Multimodal Phenotyping Dataset of Driving Fatigue -- The Raw Dataset and Questionnaire Information". https://figshare.com/articles/dataset/MPD-DF_Multimodal_Phenotyping_Dataset_of_Driving_Fatigue_--_The_Raw_Dataset_and_Questionnaire_Information/28455737/1. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: MPD-DF: Multimodal Phenotyping Dataset of Driving Fatigue -- The Raw Dataset and Questionnaire Information, https://doi.org/10.6084/m9.figshare.28455737.v2 (CC-BY-4.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.1038/s41597-026-06634-4
+
+## What was converted
+- Every EEG/physiological recording in EDF format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 50 .txt file(s); 1 .xlsx file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: This study was approved by the Fudan University Ethics Committee (approval number: FE23156I).
+
+## At a glance
+
+- 50 participant(s); 100 EEG recording(s); task(s): mpddf; device (sidecar): n/a; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).
+
+## Licence basis
+
+The Figshare API record states no licence; the licence of this deposit (CC-BY-4.0) is taken from the DataCite rights of the record's DOI 10.6084/m9.figshare.28455737.v2.

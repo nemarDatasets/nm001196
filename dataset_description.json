@@ -1,0 +1,32 @@
+{
+  "Name": "MPD-DF: Multimodal Phenotyping Dataset of Driving Fatigue -- The Raw Dataset and Questionnaire Information",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Jiayi Li",
+    "Cong Fu",
+    "Jinbu Tang",
+    "Ligang Zhou",
+    "Hao Chen",
+    "Wei Zhou",
+    "Chen Chen",
+    "Jingchun Luo"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.28455737.v2",
+      "URL": "https://figshare.com/articles/dataset/MPD-DF_Multimodal_Phenotyping_Dataset_of_Driving_Fatigue_--_The_Raw_Dataset_and_Questionnaire_Information/28455737/2"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-026-06634-4",
+    "https://figshare.com/articles/dataset/MPD-DF_Multimodal_Phenotyping_Dataset_of_Driving_Fatigue_--_The_Raw_Dataset_and_Questionnaire_Information/28455737/1",
+    "https://doi.org/10.6084/m9.figshare.28455737"
+  ],
+  "EthicsApprovals": [
+    "This study was approved by the Fudan University Ethics Committee (approval number: FE23156I)."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
