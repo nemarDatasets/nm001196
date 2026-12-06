@@ -1,3 +1,12 @@
+1.0.2 2026-12-06
+  - Relabelled the 100 recordings from the upstream device names: task-simulateddriving (the paper's standardized 2-hour simulated driving task) replaces task-mpddf, and acq-eeg (MPDDF_raw_NN_EEG.edf, LiveAmp) and acq-psg (MPDDF_raw_NN_PSG.edf, Grael 4K PSG) replace the invented run-2, because the two files of a participant are two devices recording the same drive.
+  - Recording time restated as 104.64 h of distinct time; the earlier figure of 208.1 h added the durations of the two simultaneous devices.
+  - Added events.tsv for all 100 recordings from the upstream physician annotation files (acq-psg events shifted by the new sidecar field StartOffsetFromEEGRecordingSeconds and cut to the PSG recording), with task-simulateddriving_events.json.
+  - Corrected channels.tsv and sidecars: EEG unit uV (it was n/a), E1-M2 and E2-M2 typed EOG (they were EEG), Thor typed RESP, per-channel filters of the PSG from the EDF headers, manufacturers Brain Products and Compumedics Neuroscan.
+  - Added sex, age, height, weight, body mass index, chronotype and sleep quality from the upstream questionnaire workbook to participants.tsv.
+  - Cited version 2 of the upstream record (DOI 10.6084/m9.figshare.28455737.v2) consistently in README, dataset_description.json and ReferencesAndLinks; the earlier README and ReferencesAndLinks pointed to version 1 and to the unversioned DOI.
+  - Rewrote the README in full, including the complete abstract of the record (it was cut mid-word) and a label key.
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.

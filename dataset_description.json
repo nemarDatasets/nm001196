@@ -20,13 +20,11 @@
     }
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.1038/s41597-026-06634-4",
-    "https://figshare.com/articles/dataset/MPD-DF_Multimodal_Phenotyping_Dataset_of_Driving_Fatigue_--_The_Raw_Dataset_and_Questionnaire_Information/28455737/1",
-    "https://doi.org/10.6084/m9.figshare.28455737"
+    "https://doi.org/10.1038/s41597-026-06634-4"
   ],
   "EthicsApprovals": [
     "This study was approved by the Fudan University Ethics Committee (approval number: FE23156I)."
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

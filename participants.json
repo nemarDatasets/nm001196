@@ -1,5 +1,45 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Participant number of the upstream file names (MPDDF_raw_NN_*), zero-padded: sub-NN"
+  },
+  "sex": {
+    "Description": "Sex as listed in the upstream 'Questionnaire information.xlsx'",
+    "Levels": {
+      "female": "female",
+      "male": "male"
+    }
+  },
+  "age": {
+    "Description": "Age as listed in the upstream 'Questionnaire information.xlsx'",
+    "Units": "year"
+  },
+  "height": {
+    "Description": "Height as listed in the upstream 'Questionnaire information.xlsx'",
+    "Units": "cm"
+  },
+  "weight": {
+    "Description": "Weight as listed in the upstream 'Questionnaire information.xlsx'",
+    "Units": "kg"
+  },
+  "bmi": {
+    "Description": "Body mass index as listed in the upstream 'Questionnaire information.xlsx'",
+    "Units": "kg/m^2"
+  },
+  "chronotype_meq": {
+    "Description": "Sleep chronotype obtained from the Morningness-Eveningness Questionnaire (MEQ), as listed upstream; the paper defines the categories by total score",
+    "Levels": {
+      "definite evening": "MEQ total score 16-30",
+      "moderate evening": "MEQ total score 31-41",
+      "intermediate": "MEQ total score 42-58",
+      "moderate morning": "MEQ total score 59-69",
+      "definite morning": "MEQ total score 70-86"
+    }
+  },
+  "sleep_quality_psqi": {
+    "Description": "Sleep quality obtained from the Pittsburgh Sleep Quality Index (PSQI), as listed upstream; the paper defines a total score of 5 or less as good sleep quality and more than 5 as poor sleep quality",
+    "Levels": {
+      "good sleep": "PSQI total score 5 or less",
+      "poor sleep": "PSQI total score above 5"
+    }
   }
 }

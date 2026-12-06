@@ -1,0 +1,5 @@
+name	type	units	description	sampling_frequency	low_cutoff	high_cutoff	notch	status	status_description
+E1-M2	EOG	mV	Electrooculogram, channel E1-M2 as labelled in the EDF header (E1 is the left-eye electrode in Fig. 4 of the data descriptor)	256	0.3	35	50	good	n/a
+E2-M2	EOG	mV	Electrooculogram, channel E2-M2 as labelled in the EDF header (E2 is the right-eye electrode in Fig. 4 of the data descriptor)	256	0.3	35	50	good	n/a
+ECG	ECG	mV	Electrocardiogram, modified lead II	1024	0.3	70	50	good	n/a
+Thor	RESP	V	Respiratory effort from the thoracic belt	32	0.1	15	50	good	n/a

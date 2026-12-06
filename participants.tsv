@@ -1,51 +1,51 @@
-participant_id
-sub-01
-sub-02
-sub-03
-sub-04
-sub-05
-sub-06
-sub-07
-sub-08
-sub-09
-sub-10
-sub-11
-sub-12
-sub-13
-sub-14
-sub-15
-sub-16
-sub-17
-sub-18
-sub-19
-sub-20
-sub-21
-sub-22
-sub-23
-sub-24
-sub-25
-sub-26
-sub-27
-sub-28
-sub-29
-sub-30
-sub-31
-sub-32
-sub-33
-sub-34
-sub-35
-sub-36
-sub-37
-sub-38
-sub-39
-sub-40
-sub-41
-sub-42
-sub-43
-sub-44
-sub-45
-sub-46
-sub-47
-sub-48
-sub-49
-sub-50
+participant_id	sex	age	height	weight	bmi	chronotype_meq	sleep_quality_psqi
+sub-01	female	29	160.5	54.9	21.31	intermediate	poor sleep
+sub-02	female	28	163	59.7	22.47	moderate morning	good sleep
+sub-03	female	31	157	47.7	19.35	moderate morning	good sleep
+sub-04	male	24	168	62.8	22.25	intermediate	good sleep
+sub-05	female	53	161	69.9	26.97	moderate morning	good sleep
+sub-06	female	33	159	65.2	25.79	moderate morning	poor sleep
+sub-07	female	24	155	45	18.73	intermediate	good sleep
+sub-08	female	25	163	50	18.82	intermediate	poor sleep
+sub-09	male	29	178	78	24.62	intermediate	good sleep
+sub-10	male	24	170	56	19.38	intermediate	poor sleep
+sub-11	male	23	186	78	22.55	intermediate	good sleep
+sub-12	female	26	158	44	17.63	intermediate	poor sleep
+sub-13	female	25	160	50	19.53	definite evening	good sleep
+sub-14	male	57	158	62	24.84	moderate morning	poor sleep
+sub-15	female	36	158	59	23.63	moderate morning	poor sleep
+sub-16	female	24	167	70	25.1	intermediate	good sleep
+sub-17	female	24	158	45	18.03	moderate evening	poor sleep
+sub-18	female	27	157	51	20.69	intermediate	good sleep
+sub-19	female	59	159	70	27.69	moderate morning	good sleep
+sub-20	female	28	155	50	20.81	intermediate	good sleep
+sub-21	male	27	168	77	27.28	intermediate	poor sleep
+sub-22	female	58	158	50.4	20.19	moderate morning	good sleep
+sub-23	male	59	166	56	20.32	moderate morning	good sleep
+sub-24	female	29	164	57	21.19	intermediate	poor sleep
+sub-25	female	40	173	69	23.05	definite morning	good sleep
+sub-26	female	57	161	56	21.6	moderate morning	good sleep
+sub-27	female	53	175	66	21.55	intermediate	poor sleep
+sub-28	female	42	153	49	20.93	moderate morning	poor sleep
+sub-29	female	24	160	55	21.48	moderate evening	good sleep
+sub-30	female	25	160	50	19.53	intermediate	poor sleep
+sub-31	male	23	175	100	32.65	intermediate	good sleep
+sub-32	female	25	164	53	19.71	moderate morning	poor sleep
+sub-33	female	57	166	59	21.41	intermediate	poor sleep
+sub-34	female	37	154	54	22.77	definite morning	good sleep
+sub-35	female	58	151	59	25.88	moderate morning	poor sleep
+sub-36	male	26	178	70	22.09	intermediate	good sleep
+sub-37	male	41	179	66	20.6	moderate morning	good sleep
+sub-38	female	31	166	51	18.51	definite morning	good sleep
+sub-39	female	26	158	50	20.03	intermediate	poor sleep
+sub-40	female	25	162.5	44	16.66	intermediate	good sleep
+sub-41	female	28	159.5	57.6	22.64	intermediate	poor sleep
+sub-42	male	34	177	79	25.22	intermediate	poor sleep
+sub-43	female	24	155.5	51.2	21.17	intermediate	good sleep
+sub-44	female	26	160	50	19.53	intermediate	good sleep
+sub-45	male	29	170	72	24.91	intermediate	poor sleep
+sub-46	male	28	170	62	21.45	intermediate	poor sleep
+sub-47	male	23	182	71.8	21.68	moderate morning	good sleep
+sub-48	female	26	158	49	19.63	intermediate	good sleep
+sub-49	male	35	166	78	28.31	moderate morning	poor sleep
+sub-50	female	57	158	52	20.83	moderate morning	poor sleep

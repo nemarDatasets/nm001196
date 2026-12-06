@@ -1,0 +1,14 @@
+onset	duration	trial_type	value	segment_index
+0	390	Wakefulness	0	1
+390	60	Fatigue1	1	14
+450	1200	Wakefulness	0	16
+1650	90	Fatigue1	1	56
+1740	1110	Wakefulness	0	59
+2850	92	Fatigue1	1	96
+2942	2308	Wakefulness	0	99
+5250	74	Fatigue1	1	176
+5324	46	Wakefulness	0	178
+5370	300	Fatigue1	1	180
+5670	150	Wakefulness	0	190
+5820	30	Fatigue1	1	195
+5850	1378	Wakefulness	0	196

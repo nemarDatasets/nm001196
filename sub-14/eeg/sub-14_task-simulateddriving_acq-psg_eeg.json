@@ -1,0 +1,38 @@
+{
+  "TaskName": "SimulatedDriving",
+  "TaskDescription": "Standardized 2-hour simulated driving task in a driving simulator (only steering, acceleration and braking were retained to control the car) on an uncongested highway section with the speed limited to the first gear, not exceeding 35 km/h; participants experienced complete day-night cycles and several short rainfall events at randomized intervals. Sessions were scheduled between 13:00 and 16:30. A physician annotated the participant's fatigue level from the EEG (see the events files).",
+  "Manufacturer": "Compumedics Neuroscan",
+  "ManufacturersModelName": "Grael 4K PSG",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1024,
+  "SoftwareFilters": {
+    "Prefilter of E1-M2 and E2-M2 (EDF prefiltering field)": {
+      "high-pass cutoff (Hz)": 0.3,
+      "low-pass cutoff (Hz)": 35,
+      "notch (Hz)": 50
+    },
+    "Prefilter of ECG (EDF prefiltering field)": {
+      "high-pass cutoff (Hz)": 0.3,
+      "low-pass cutoff (Hz)": 70,
+      "notch (Hz)": 50
+    },
+    "Prefilter of Thor (EDF prefiltering field)": {
+      "high-pass cutoff (Hz)": 0.1,
+      "low-pass cutoff (Hz)": 15,
+      "notch (Hz)": 50
+    }
+  },
+  "HardwareFilters": "n/a",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MISCChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "RecordingDuration": 7277.0,
+  "RecordingType": "continuous",
+  "StartOffsetFromEEGRecordingSeconds": 7
+}

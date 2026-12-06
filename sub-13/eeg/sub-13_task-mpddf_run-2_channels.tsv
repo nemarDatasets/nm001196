@@ -1,5 +1,0 @@
-name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-E1-M2	EEG	mV	0.3	15.0	ElectroEncephaloGram	256	good	n/a
-E2-M2	EEG	mV	0.3	15.0	ElectroEncephaloGram	256	good	n/a
-ECG	ECG	mV	0.3	15.0	ElectroCardioGram	1024	good	n/a
-Thor	RESP	V	0.3	15.0	Respiration	32	good	n/a

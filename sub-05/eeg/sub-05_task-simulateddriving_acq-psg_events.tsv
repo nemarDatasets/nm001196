@@ -1,0 +1,12 @@
+onset	duration	trial_type	value	segment_index
+0	593	Wakefulness	0	1
+593	92	Fatigue1	1	21
+685	59	Wakefulness	0	24
+744	422	Fatigue1	1	26
+1166	389	Wakefulness	0	40
+1555	45	Fatigue1	1	53
+1600	494	Severe Artifacts	Severe Artifacts	54
+2094	333	Wakefulness	0	71
+2427	1325	Fatigue1	1	82
+3752	2134	Severe Artifacts	Severe Artifacts	126
+5886	1316	Severe Artifacts	Severe Artifacts	197

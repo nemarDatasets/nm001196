@@ -1,0 +1,28 @@
+{
+  "onset": {
+    "Description": "Onset of the label in seconds from the first sample of the recording the file belongs to. For acq-eeg files: the clock time of the label line in the upstream annotation file minus the start clock time of the upstream EEG EDF header (both whole seconds). For acq-psg files: the acq-eeg onset minus StartOffsetFromEEGRecordingSeconds of the acq-psg sidecar, cut to the extent of the PSG recording (never below 0)",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Time until the next label line of the same annotation file; for the last line the time until the end of the EEG recording, as the data descriptor and the upstream DataAlign.py treat the last annotation. In acq-psg files the label is cut to the extent of the PSG recording",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Physician annotation of the participant's state or of signal quality for the segment starting at the onset, named as in the data descriptor",
+    "Levels": {
+      "Wakefulness": "Label 0: dominant beta rhythms and frequent rapid eye movements in the EEG",
+      "Fatigue1": "Label 1: emergence of alpha waves alongside beta waves, onset of fatigue",
+      "Fatigue2": "Label 2: significant or diffuse alpha rhythms with mixed low-frequency waves, drowsy state",
+      "Fatigue3": "Label 3: characteristic waves of non-rapid eye movement stage 1 or 2 sleep (paper: 'Fatigue3 or Fatigue4 (Labels: 3 or 4)')",
+      "Fatigue4": "Label 4: characteristic waves of non-rapid eye movement stage 1 or 2 sleep (paper: 'Fatigue3 or Fatigue4 (Labels: 3 or 4)')",
+      "Signal Abnormality": "Abnormalities in the signals that interfere with the accurate annotation",
+      "Severe Artifacts": "Severe signal artifacts that interfere with accurate annotation"
+    }
+  },
+  "value": {
+    "Description": "Third field of the upstream annotation line exactly as recorded: a fatigue-level label 0 to 4, or the text 'Signal Abnormality' or 'Severe Artifacts'"
+  },
+  "segment_index": {
+    "Description": "Second field of the upstream annotation line: the sequence number of the 30-second data segment (the physician annotated in 30-second segments) that contains the label start, counted from 1 at the first segment of the annotation file"
+  }
+}

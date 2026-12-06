@@ -1,0 +1,37 @@
+onset	duration	trial_type	value	segment_index
+0	2123	Wakefulness	0	1
+2123	46	Fatigue1	1	71
+2169	901	Wakefulness	0	73
+3070	30	Fatigue1	1	103
+3100	175	Wakefulness	0	104
+3275	22	Fatigue1	1	110
+3297	107	Wakefulness	0	110
+3404	108	Fatigue1	1	114
+3512	79	Wakefulness	0	118
+3591	40	Fatigue1	1	120
+3631	214	Fatigue2	2	122
+3845	48	Wakefulness	0	129
+3893	55	Fatigue2	2	130
+3948	13	Fatigue1	1	132
+3961	41	Signal Abnormality	Signal Abnormality	133
+4002	25	Fatigue2	2	134
+4027	91	Fatigue1	1	135
+4118	29	Fatigue2	2	138
+4147	125	Fatigue1	1	139
+4272	29	Fatigue2	2	143
+4301	52	Fatigue1	1	144
+4353	44	Fatigue1	1	146
+4397	79	Fatigue2	2	147
+4476	127	Fatigue1	1	150
+4603	50	Fatigue2	2	154
+4653	371	Wakefulness	0	156
+5024	266	Fatigue2	2	168
+5290	89	Fatigue1	1	177
+5379	143	Fatigue2	2	180
+5522	552	Signal Abnormality	Signal Abnormality	185
+6074	693	Wakefulness	0	203
+6767	29	Fatigue1	1	226
+6796	225	Wakefulness	0	227
+7021	71	Fatigue1	1	235
+7092	423	Wakefulness	0	237
+7515	227	Fatigue2	2	251
