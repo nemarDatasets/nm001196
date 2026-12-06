@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "MPD-DF: Multimodal Phenotyping Dataset of Driving Fatigue -- The Raw Dataset and Questionnaire Information",
+  "description": "MPD-DF is a multimodal phenotyping dataset of driving fatigue from 50 participants who each completed a standardized 2-hour simulated driving task. Recordings include 32-channel EEG, single-lead ECG, dual-channel EOG and thoracic respiratory effort, acquired simultaneously with two devices. A physician annotated fatigue levels in 30-second segments, and fatigue-related questionnaire results are included. The dataset supports fatigue-related algorithm development, cross-dataset model validation and investigation of fatigue mechanisms for transportation safety research.",
+  "methods_description": "Fifty participants each performed one 2-hour simulated driving task while a 32-channel EEG amplifier (LiveAmp, Brain Products, 500 Hz) and a polysomnography system (Grael 4K PSG, Compumedics Neuroscan) recorded ECG, two EOG channels and thoracic respiratory effort simultaneously. A physician annotated fatigue level from the EEG in 30-second segments, provided as events.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Jiayi Li": {},
     "Cong Fu": {},
@@ -13,6 +18,33 @@
       "orcid": "0000-0001-5138-6458"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "driving fatigue"
+    },
+    {
+      "term": "polysomnography"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "Electrooculography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
+    },
+    {
+      "term": "driving simulation"
+    },
+    {
+      "term": "multimodal physiological signals"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.28455737.v2",
@@ -35,14 +67,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "MPD-DF: Multimodal Phenotyping Dataset of Driving Fatigue -- The Raw Dataset and Questionnaire Information",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "12.21 GB (101 files)"
   ],
@@ -52,32 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "MPD-DF is a multimodal phenotyping dataset of driving fatigue collected from 50 participants during a standardized 2-hour driving simulation. It includes 32-channel EEG, single-lead ECG, dual-channel EOG and thoracic respiratory effort signals, together with fatigue-related questionnaire results and expert-physician fatigue level annotations. The dataset supports fatigue-related algorithm development, cross-dataset model validation and investigation of fatigue mechanisms.",
-  "methods_description": "Fifty participants completed a standardized 2-hour simulated driving task while two devices recorded at the same time: a 32-channel EEG amplifier (500 Hz) and a polysomnography system with one ECG channel, two EOG channels and thoracic respiratory effort. A physician annotated fatigue levels from the EEG; the annotations are provided as events. Recordings are stored as EDF files in BIDS format.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "driving fatigue"
-    },
-    {
-      "term": "multimodal physiological signals"
-    },
-    {
-      "term": "driving simulation"
-    },
-    {
-      "term": "ECG"
-    },
-    {
-      "term": "EOG"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "41d5d8697f05541c7c687f139dedb216ee133ede9c5fff238d930d79ca8bee9a"
+  "source_hash": "3dd07d473cb444f2335d6b836790deeb204d8cb24246b78f3cbaa6a94e7b084a"
 }
