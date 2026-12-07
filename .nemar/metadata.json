@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MPD-DF: Multimodal Phenotyping Dataset of Driving Fatigue -- The Raw Dataset and Questionnaire Information",
-  "description": "MPD-DF is a multimodal phenotyping dataset of driving fatigue from 50 participants who each completed a standardized 2-hour simulated driving task. Recordings include 32-channel EEG, single-lead ECG, dual-channel EOG and thoracic respiratory effort, acquired simultaneously with two devices. A physician annotated fatigue levels in 30-second segments, and fatigue-related questionnaire results are included. The dataset supports fatigue-related algorithm development, cross-dataset model validation and investigation of fatigue mechanisms for transportation safety research.",
-  "methods_description": "Fifty participants each performed one 2-hour simulated driving task while a 32-channel EEG amplifier (LiveAmp, Brain Products, 500 Hz) and a polysomnography system (Grael 4K PSG, Compumedics Neuroscan) recorded ECG, two EOG channels and thoracic respiratory effort simultaneously. A physician annotated fatigue level from the EEG in 30-second segments, provided as events.",
+  "description": "The Multimodal Phenotyping Dataset of Driving Fatigue (MPD-DF) contains raw recordings from 50 participants who each completed a standardized 2-hour simulated driving task. Simultaneous 32-channel EEG and polysomnography (ECG, dual EOG, thoracic respiratory effort) were acquired. A physician annotated fatigue levels in 30-second segments, and fatigue-related questionnaire results accompany the recordings. The dataset supports fatigue algorithm development, cross-dataset model validation, and research on fatigue mechanisms in transportation safety.",
+  "methods_description": "Fifty participants performed a 2-hour simulated driving task while a 32-channel EEG amplifier (LiveAmp, Brain Products) and a PSG system (Grael 4K PSG, Compumedics Neuroscan) recorded simultaneously. The PSG recorded one ECG channel, two EOG channels and thoracic respiratory effort. A physician annotated fatigue level from the EEG in 30-second segments.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -78,8 +78,9 @@
   "formats": [
     ".edf",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3dd07d473cb444f2335d6b836790deeb204d8cb24246b78f3cbaa6a94e7b084a"
+  "source_hash": "5e2bc84547bd797c9b213cff8e4ce308d6ad962bb82d61b90b77cd747f0d8b82"
 }
