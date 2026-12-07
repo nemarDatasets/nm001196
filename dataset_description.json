@@ -26,5 +26,6 @@
     "This study was approved by the Fudan University Ethics Committee (approval number: FE23156I)."
   ],
   "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001196"
 }
