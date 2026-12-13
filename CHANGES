@@ -1,3 +1,6 @@
+1.0.3 2026-12-13
+  - Update CHANGES date for release gate verification.
+
 1.0.2 2026-12-06
   - Relabelled the 100 recordings from the upstream device names: task-simulateddriving (the paper's standardized 2-hour simulated driving task) replaces task-mpddf, and acq-eeg (MPDDF_raw_NN_EEG.edf, LiveAmp) and acq-psg (MPDDF_raw_NN_PSG.edf, Grael 4K PSG) replace the invented run-2, because the two files of a participant are two devices recording the same drive.
   - Recording time restated as 104.64 h of distinct time; the earlier figure of 208.1 h added the durations of the two simultaneous devices.
