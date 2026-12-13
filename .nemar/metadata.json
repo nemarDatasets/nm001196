@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MPD-DF: Multimodal Phenotyping Dataset of Driving Fatigue -- The Raw Dataset and Questionnaire Information",
-  "description": "The Multimodal Phenotyping Dataset of Driving Fatigue (MPD-DF) contains raw recordings from 50 participants who each completed a standardized 2-hour simulated driving task. Simultaneous 32-channel EEG and polysomnography (ECG, dual EOG, thoracic respiratory effort) were acquired. A physician annotated fatigue levels in 30-second segments, and fatigue-related questionnaire results accompany the recordings. The dataset supports fatigue algorithm development, cross-dataset model validation, and research on fatigue mechanisms in transportation safety.",
-  "methods_description": "Fifty participants performed a 2-hour simulated driving task while a 32-channel EEG amplifier (LiveAmp, Brain Products) and a PSG system (Grael 4K PSG, Compumedics Neuroscan) recorded simultaneously. The PSG recorded one ECG channel, two EOG channels and thoracic respiratory effort. A physician annotated fatigue level from the EEG in 30-second segments.",
+  "description": "MPD-DF is a multimodal phenotyping dataset of driving fatigue from 50 participants who each performed a standardized 2-hour simulated driving task. It contains simultaneous 32-channel EEG and polysomnography recordings (ECG, dual-channel EOG, thoracic respiratory effort), together with fatigue-level annotations made by an expert physician in 30-second segments. The dataset supports fatigue-related algorithm development, cross-dataset model validation, and research into fatigue mechanisms for transportation safety.",
+  "methods_description": "Fifty participants each completed one 2-hour simulated driving task while a 32-channel EEG amplifier (LiveAmp, Brain Products, 500 Hz) and a polysomnography system (Grael 4K PSG, Compumedics Neuroscan; ECG, two EOG channels, thoracic respiratory effort) recorded simultaneously. A physician annotated fatigue levels from the EEG in 30-second segments, and these annotations are provided as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,13 @@
       "term": "EEG"
     },
     {
+      "term": "polysomnography"
+    },
+    {
       "term": "driving fatigue"
     },
     {
-      "term": "polysomnography"
+      "term": "simulated driving"
     },
     {
       "term": "Electrocardiography",
@@ -37,9 +40,6 @@
       "term": "Electrooculography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
-    },
-    {
-      "term": "driving simulation"
     },
     {
       "term": "multimodal physiological signals"
@@ -82,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5e2bc84547bd797c9b213cff8e4ce308d6ad962bb82d61b90b77cd747f0d8b82"
+  "source_hash": "7b285243293afc85a21b7a7ce1813ba5f937963a124a7e5867d3bc7c9c44fbb0"
 }
